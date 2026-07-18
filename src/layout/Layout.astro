@@ -1,0 +1,16 @@
+---
+import BaseHead from "../components/BaseHead.astro";
+import "../styles/global.css";
+const { bodyClass = "", title, description, image='' } = Astro.props;
+---
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <BaseHead title={title} description={description} image={image}/>
+  </head>
+  <body class={bodyClass}>
+    <slot />
+  </body>
+  
+</html>
